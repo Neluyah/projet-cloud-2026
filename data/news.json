@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "title": "New Features in Azure Blob Storage",
+        "content": "Microsoft announces new tiering options..."
+    },
+    {
+        "id": 2,
+        "title": "Python 3.14 Released",
+        "content": "The new version includes..."
+    }
+]

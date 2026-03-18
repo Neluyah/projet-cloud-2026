@@ -1,0 +1,4 @@
+- question: "How to deploy this app?"
+  answer: "Use Docker or deploy to Azure App Service."
+- question: "Is data persistent?"
+  answer: "Only if you use Azure Blob Storage, otherwise it reads from local files."

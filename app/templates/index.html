@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet Cloud 2026</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background-color: #f4f4f9; }
+        h1 { color: #333; }
+        h2 { color: #555; border-bottom: 2px solid #ddd; padding-bottom: 10px; }
+        .container { max-width: 800px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .item { margin-bottom: 15px; padding: 10px; border-left: 4px solid #007bff; background: #f9f9f9; }
+        .faq-question { font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Projet Cloud 2026 Dashboard</h1>
+        
+        <section>
+            <h2>Last News</h2>
+            {% for n in news %}
+            <div class="item">
+                <h3>{{ n.title }}</h3>
+                <p>{{ n.content }}</p>
+            </div>
+            {% else %}
+            <p>No news available.</p>
+            {% endfor %}
+        </section>
+
+        <section>
+            <h2>Upcoming Events</h2>
+            {% for e in events %}
+            <div class="item">
+                <h3>{{ e.title }}</h3>
+                <p><strong>Date:</strong> {{ e.date }} | <strong>Location:</strong> {{ e.location }}</p>
+            </div>
+            {% else %}
+            <p>No upcoming events.</p>
+            {% endfor %}
+        </section>
+
+        <section>
+            <h2>FAQ</h2>
+            {% for f in faq %}
+            <div class="item">
+                <p class="faq-question">Q: {{ f.question }}</p>
+                <p>A: {{ f.answer }}</p>
+            </div>
+            {% else %}
+            <p>No FAQ available.</p>
+            {% endfor %}
+        </section>
+    </div>
+</body>
+</html>

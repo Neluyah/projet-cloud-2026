@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: cloud-projet-config
+  namespace: cloud-projet-ns
+data:
+  AZURE_CONTAINER_NAME: "data"
+  CACHE_TTL: "60"

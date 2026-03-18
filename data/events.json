@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "title": "Cloud Confernece 2026",
+        "date": "2026-06-15",
+        "location": "Paris"
+    },
+    {
+        "id": 2,
+        "title": "Azure Workshop",
+        "date": "2026-07-20",
+        "location": "Online"
+    }
+]
